@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+}
+
+/* navbar */
+
+.navbar {
+    background-color: #222;
+    color: #FFD035;
+    padding: 30px;
+    display: flex;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 2em;
+    display: inline;
+    margin-right: auto;
+}
+
+.navbar a {
+    color: #FFD035;
+    display: inline;
+    float: right;
+    margin: 5px 25px;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* page content */
+
+#content {
+    margin: 0;
+    min-height: 90vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #5c5c5c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+#content h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 4em;
+    text-shadow: 1px 1px 5px black;
+}
+
+#aboutusbg {
+    background-color: #5c5c5c;
+    width: 50vw;
+    font-size: 1.5em;
+    padding: 50px;
+}
