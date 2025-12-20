@@ -1,3 +1,5 @@
+/* Sets a random one of 3 background images */
+
 const images = ['hero1.jpg', 'hero2.jpg', 'hero3.jpg'];
 const folderPath = 'images/';
 
@@ -12,7 +14,8 @@ function setRandomBackground() {
     const contentDiv = document.getElementById('content');
     
     if (contentDiv) {
-        contentDiv.style.backgroundImage = `${imageUrl}`;
+        const overlay = 'linear-gradient(rgba(80, 80, 80, 0.6), rgba(80, 80, 80, 0.6))';
+        contentDiv.style.backgroundImage = `${overlay}, ${imageUrl}`;
     }
 }
 

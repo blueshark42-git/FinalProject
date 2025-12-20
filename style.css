@@ -1,5 +1,6 @@
 body {
     margin: 0;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 /* navbar */
@@ -9,7 +10,6 @@ body {
     color: #FFD035;
     padding: 30px;
     display: flex;
-    font-family: 'Courier New', Courier, monospace;
 }
 
 .navbar h1 {
@@ -49,14 +49,45 @@ body {
 }
 
 #content h1 {
-    font-family: 'Courier New', Courier, monospace;
     font-size: 4em;
     text-shadow: 1px 1px 5px black;
 }
 
+/* only for About Us page */
 #aboutusbg {
     background-color: #5c5c5c;
     width: 50vw;
     font-size: 1.5em;
     padding: 50px;
+}
+
+/* only for Sign Up page */
+#resform {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#resform fieldset {
+    background-color: #5c5c5c;
+    border-color: #FFD035;
+    font-size: 1.5em;
+    min-width: 250px;
+    align-content: center;
+    text-align: center;
+}
+
+select {
+    font-size: 0.8em;
+}
+
+legend {
+    background-color: #333
+}
+
+#formbuttons input {
+    background-color: #FFD035;
+    font-size: 1.5em;
 }
