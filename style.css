@@ -61,8 +61,8 @@ body {
     padding: 50px;
 }
 
-/* only for Sign Up page */
-#resform {
+/* form styles */
+#form {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -70,7 +70,7 @@ body {
     gap: 20px;
 }
 
-#resform fieldset {
+#form fieldset {
     background-color: #5c5c5c;
     border-color: #FFD035;
     font-size: 1.5em;
@@ -90,4 +90,15 @@ legend {
 #formbuttons input {
     background-color: #FFD035;
     font-size: 1.5em;
+}
+
+/* only for BMI Calc */
+#resultPrev {
+    font-size: 2em;
+    text-shadow: 1px 1px 5px black;
+}
+
+#result {
+    font-size: 3em;
+    text-shadow: 1px 1px 5px black;
 }

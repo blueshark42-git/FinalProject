@@ -20,3 +20,21 @@ function setRandomBackground() {
 }
 
 window.onload = setRandomBackground;
+
+/* BMI Calculator */
+
+function bmiCalc() {
+
+
+    let weight = parseFloat(document.getElementById("weight").value);
+    let heightFt = parseFloat(document.getElementById("feet").value);
+    let heightIn = parseFloat(document.getElementById("inches").value);
+
+    let totalHeightIn = (heightFt * 12) + heightIn;
+
+    let bmi = 703 * (weight / (totalHeightIn ** 2));
+
+    if (bmi > 0){
+        document.getElementById("result").innerHTML = bmi.toFixed(1);
+    }
+}
